@@ -1,4 +1,9 @@
-<img src="./assets/banner-forja.webp" alt="é o felps. Cubo de grafite com trilhas de cobre e símbolos de jogos, automação e IA." width="100%">
+<picture>
+  <source media="(max-width: 960px) and (prefers-reduced-motion: reduce)" srcset="./assets/banner-felps-mobile.webp">
+  <source media="(max-width: 960px)" srcset="./assets/banner-felps-mobile-animado.webp">
+  <source media="(prefers-reduced-motion: no-preference)" srcset="./assets/banner-felps-animado.webp">
+  <img src="./assets/banner-felps.webp" alt="Felipe Moraes, Felps. Projetos: Forja Agentes, LogiMouse, Orbyx, Projetista FTTH e Minha Ateky. Linguagens: TypeScript, JavaScript, Python e AutoLISP." width="100%">
+</picture>
 
 # Software, automação e IA aplicada
 
