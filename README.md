@@ -1,27 +1,38 @@
-### Desenvolvedor de aplicações web, desktop e mobile
+<img src="./assets/banner-forja.webp" alt="é o felps. Cubo de grafite com trilhas de cobre e símbolos de jogos, automação e IA." width="100%">
 
-Crio ferramentas para automatizar tarefas e transformar processos técnicos em aplicações práticas. Meu trabalho conecta desenvolvimento de software, AutoCAD e dados geográficos.
+# Software, automação e IA aplicada
 
-## O que desenvolvo
+Desenvolvo aplicações web, desktop e mobile. Trabalho com ferramentas para Linux, automação de AutoCAD e dados geográficos. Também exploro agentes de IA e protótipos de jogos.
 
-- **Aplicações web** com React e TypeScript.
-- **Ferramentas desktop** com Electron e automações para AutoCAD.
-- **Aplicações mobile** com React Native e Expo.
-- **Integrações geográficas** com mapas e arquivos KML/KMZ.
+[Portfólio MORQA](https://morqa.tech/) · [Repositórios públicos](https://github.com/felipecscontanova-glitch?tab=repositories)
 
-## Tecnologias presentes nos meus projetos
+## Projetos em destaque
 
-| Área | Tecnologias |
-| --- | --- |
-| Linguagens | JavaScript · TypeScript · Python |
-| Web | React · Vite |
-| Mobile | React Native · Expo |
-| Desktop | Electron |
-| Testes | Vitest · Jest · Playwright |
-| Mapas e CAD | Google Maps · Google Earth · AutoCAD · KML/KMZ |
+### [Forja Agentes](https://morqa.tech/produtos/forja-agentes/)
 
-## Ferramentas que crio
+Orquestra agentes de IA para planejar, dividir, executar e revisar tarefas de desenvolvimento de software, com critérios de aceite e verificação das entregas.
 
-**ORBYX PAINEL CENTRALIZADO DE AUTOMAÇÕES**  
-Ferramentas para automatizar tarefas no ambiente CAD, Integração de dados geográficos ao fluxo de trabalho no AutoCAD, Importação e exportação entre desenho técnico e visualização geográfica.
+### [LogiMouse](https://github.com/felipecscontanova-glitch/logimouse)
 
+Painel de código aberto para configurar mouses e headsets no Linux. Inclui remapeamento de botões, perfis por aplicativo e controles de áudio em dispositivos compatíveis.
+
+[![Status dos testes automatizados do LogiMouse](https://github.com/felipecscontanova-glitch/logimouse/actions/workflows/testes.yml/badge.svg?branch=main)](https://github.com/felipecscontanova-glitch/logimouse/actions/workflows/testes.yml)
+
+### [Orbyx](https://morqa.tech/produtos/orbyx/)
+
+Painel de automações para CAD que reúne rotinas AutoLISP e ferramentas para trocar dados entre AutoCAD e Google Earth.
+
+### Projetos na Ateky
+
+- **[Projetista FTTH](https://morqa.tech/produtos/projetista-ftth/)** · Editor para desenhar pré-projetos de redes de fibra sobre mapas e exportar os desenhos em KMZ.
+- **Minha Ateky** · Aplicativo para assinantes consultarem faturas, acessarem contratos e gerenciarem a conexão. Disponível no [Google Play](https://play.google.com/store/apps/details?id=br.net.ateky.ixc) e na [App Store](https://apps.apple.com/br/app/minha-ateky/id1545179105).
+
+<details>
+<summary>Tecnologias que uso</summary>
+
+- **Linguagens** · JavaScript, TypeScript e Python
+- **Web, mobile e desktop** · React, Vite, React Native, Expo, Electron e GTK
+- **CAD e mapas** · AutoCAD, AutoLISP, Google Maps, Google Earth e KML/KMZ
+- **Testes** · Vitest, Jest e Playwright
+
+</details>
