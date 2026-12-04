@@ -27,11 +27,6 @@ Painel de código aberto para configurar mouses e headsets no Linux. Inclui rema
 
 Painel de automações para CAD que reúne rotinas AutoLISP e ferramentas para trocar dados entre AutoCAD e Google Earth.
 
-### Projetos na Ateky
-
-- **[Projetista FTTH](https://morqa.tech/produtos/projetista-ftth/)** · Editor para desenhar pré-projetos de redes de fibra sobre mapas e exportar os desenhos em KMZ.
-- **Minha Ateky** · Aplicativo para assinantes consultarem faturas, acessarem contratos e gerenciarem a conexão. Disponível no [Google Play](https://play.google.com/store/apps/details?id=br.net.ateky.ixc) e na [App Store](https://apps.apple.com/br/app/minha-ateky/id1545179105).
-
 <details>
 <summary>Tecnologias que uso</summary>
 
